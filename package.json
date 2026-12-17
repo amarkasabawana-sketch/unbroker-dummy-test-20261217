@@ -1,0 +1,1 @@
+{"description":"Dummy uji Unbroker Cloud: /health + WebSocket echo/ping. Tanpa API key, tanpa data pribadi.","engines":{"node":">=20"},"name":"nadia-unbroker-dummy","private":true,"scripts":{"start":"node server.mjs"},"type":"module","version":"1.0.0"}
